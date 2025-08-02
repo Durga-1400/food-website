@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Food Recipe Finder</title>
+  <link rel="stylesheet" href="style.css" />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+</head>
+<body>
+  <header>
+    <div class="logo-title">
+
+      <span>🍽️ Food Recipe Finder</span>
+    </div>
+    <div class="search-bar">
+      <input type="text" id="searchInput" placeholder="Search recipes..." />
+      <button onclick="fetchRecipes()">Search</button>
+    </div>
+  </header>
+
+  <main>
+    <div id="recipesContainer" class="recipes-grid"></div>
+    <div id="recipeDetail" class="recipe-detail" style="display: none;"></div>
+  </main>
+
+  <footer>
+
+      <p>© 2025 Food Recipe Finder | All rights reserved</p>
+    
+  </footer>
+
+  <script src="index.js"></script>
+</body>
+</html>
